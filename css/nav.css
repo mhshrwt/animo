@@ -246,6 +246,20 @@
   }
 }
 
+@media (max-width: 640px) {
+  .ah-nav {
+    padding: 14px var(--ah-gutter);
+  }
+  .ah-menu {
+    padding: 88px var(--ah-gutter) 28px;
+    overflow-y: auto;
+  }
+  .ah-menu__link {
+    font-size: clamp(1.75rem, 8vw, 2.5rem);
+    gap: 14px;
+  }
+}
+
 /* Fullscreen Tree Menu Drawer */
 .ah-menu {
   position: fixed;

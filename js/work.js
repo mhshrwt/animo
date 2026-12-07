@@ -103,6 +103,17 @@
         tr = 0;
         ensureTick();
       });
+
+      // Touch tap toggles full-color spotlight on mobile
+      card.addEventListener('click', (e) => {
+        if (window.matchMedia('(pointer: coarse)').matches) {
+          const r = card.getBoundingClientRect();
+          tx = ((e.clientX - r.left) / r.width) * 100 || 50;
+          ty = ((e.clientY - r.top) / r.height) * 100 || 45;
+          tr = tr > 0 ? 0 : 220;
+          ensureTick();
+        }
+      });
     });
 
     // Infinite Auto-Drifting & Pointer-Draggable Project Reel

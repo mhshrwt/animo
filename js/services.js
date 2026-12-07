@@ -46,6 +46,23 @@
 
     if (!processSec || !viewport || !track || typeof gsap === 'undefined' || typeof ScrollTrigger === 'undefined') return;
 
+    // SVG stroke-draw icons on enter (works on both desktop & mobile)
+    cards.forEach((card, i) => {
+      const paths = card.querySelectorAll('.ah-proc-card__icon svg *');
+      if (!paths.length) return;
+      gsap.to(paths, {
+        strokeDashoffset: 0,
+        duration: 1.0,
+        delay: i * 0.08,
+        ease: 'power2.out',
+        scrollTrigger: {
+          trigger: processSec,
+          start: 'top 78%',
+          once: true
+        }
+      });
+    });
+
     const mm = gsap.matchMedia();
     mm.add('(min-width: 721px)', () => {
       const getDist = () => Math.max(0, track.scrollWidth - viewport.clientWidth + 40);
@@ -71,23 +88,6 @@
             }
           }
         }
-      });
-
-      // SVG stroke-draw icons on enter
-      cards.forEach((card, i) => {
-        const paths = card.querySelectorAll('.ah-proc-card__icon svg *');
-        if (!paths.length) return;
-        gsap.to(paths, {
-          strokeDashoffset: 0,
-          duration: 1.0,
-          delay: i * 0.08,
-          ease: 'power2.out',
-          scrollTrigger: {
-            trigger: processSec,
-            start: 'top 72%',
-            once: true
-          }
-        });
       });
 
       return () => {
