@@ -1,0 +1,1430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Animo® — Creative Agency &amp; Digital Craft Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/nav.css" />
+  <link rel="stylesheet" href="css/sections.css" />
+</head>
+<body class="is-loading">
+
+  <!-- Custom Cursor -->
+  <div class="ah-cursor" id="ah-cursor" aria-hidden="true"></div>
+  <div class="ah-cursor-ring" id="ah-cursor-ring" aria-hidden="true">
+    <span id="ah-cursor-label"></span>
+  </div>
+
+  <!-- Preloader -->
+  <div class="ah-preloader" id="ah-preloader" aria-hidden="true">
+    <div class="ah-preloader__inner" id="ah-preloader-inner">
+      <div class="ah-preloader__top">
+        <span class="ah-preloader__brand">ANIMO</span>
+        <span>CRAFTING SOMETHING BOLD</span>
+      </div>
+      <div class="ah-preloader__count" id="ah-preloader-count">000</div>
+      <div class="ah-preloader__bar-track">
+        <div class="ah-preloader__bar" id="ah-preloader-bar"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header & Floating Pill Navigation -->
+  <header class="ah-nav" id="ah-nav">
+    <a href="#hero" class="ah-logo" data-magnetic>
+      <svg width="24" height="24" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="ahLogoGrad" x1="0" y1="0" x2="28" y2="28" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#ffc58f" />
+            <stop offset="55%" stop-color="#ff5a2a" />
+            <stop offset="100%" stop-color="#c8102e" />
+          </linearGradient>
+        </defs>
+        <path d="M14 3L25 24H19.8L14 12.2L8.2 24H3L14 3Z" fill="url(#ahLogoGrad)" />
+        <circle cx="14" cy="21.5" r="2.6" fill="#ff5a2a" />
+      </svg>
+      <span>Animo<sup>®</sup></span>
+    </a>
+
+    <nav class="ah-nav__links" id="ah-nav-links" aria-label="Primary navigation">
+      <span class="ah-nav__indicator" id="ah-nav-indicator" aria-hidden="true"></span>
+
+      <div class="ah-nav__item">
+        <a href="#hero" class="ah-nav__link is-active">
+          <span>Home</span>
+          <svg class="ah-nav__chev" viewBox="0 0 12 12" fill="none"><path d="M2.5 4.5L6 8L9.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </a>
+        <div class="ah-dropdown">
+          <a href="#hero"><span>Home 1 — Flagship</span><span class="ah-dd-tag">Active</span></a>
+          <a href="#about"><span>Studio Overview</span><span class="ah-dd-tag">01</span></a>
+        </div>
+      </div>
+
+      <div class="ah-nav__item">
+        <a href="#services" class="ah-nav__link">
+          <span>Services</span>
+          <svg class="ah-nav__chev" viewBox="0 0 12 12" fill="none"><path d="M2.5 4.5L6 8L9.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </a>
+        <div class="ah-dropdown">
+          <a href="#services"><span>Brand Strategy</span><span class="ah-dd-tag">01</span></a>
+          <a href="#services"><span>Visual Identity</span><span class="ah-dd-tag">02</span></a>
+          <a href="#services"><span>Web Design &amp; Dev</span><span class="ah-dd-tag">03</span></a>
+          <a href="#services"><span>Motion &amp; 3D</span><span class="ah-dd-tag">04</span></a>
+          <a href="#services"><span>Growth &amp; Digital</span><span class="ah-dd-tag">05</span></a>
+        </div>
+      </div>
+
+      <div class="ah-nav__item">
+        <a href="#team" class="ah-nav__link">Careers</a>
+      </div>
+
+      <div class="ah-nav__item">
+        <a href="#journal" class="ah-nav__link">Journal</a>
+      </div>
+
+      <div class="ah-nav__item">
+        <a href="#work" class="ah-nav__link">
+          <span>Pages</span>
+          <svg class="ah-nav__chev" viewBox="0 0 12 12" fill="none"><path d="M2.5 4.5L6 8L9.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </a>
+        <div class="ah-dropdown">
+          <a href="#work"><span>Selected Work</span><span class="ah-dd-tag">12</span></a>
+          <a href="#clients"><span>Clients Wall</span><span class="ah-dd-tag">05</span></a>
+          <a href="#team"><span>Team Deck</span><span class="ah-dd-tag">06</span></a>
+        </div>
+      </div>
+
+      <div class="ah-nav__item">
+        <a href="#contact" class="ah-nav__link">Contact</a>
+      </div>
+    </nav>
+
+    <div class="ah-nav__actions">
+      <a href="#contact" class="ah-social-circle" aria-label="Instagram" data-magnetic>
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+      </a>
+      <a href="#work" class="ah-social-circle" aria-label="Dribbble" data-magnetic>
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6c4.2 3.8 7.1 8.4 8.6 14.9M3.2 13.3c5.5-.4 10.6.8 15.8 4.1M19.5 6.8c-3.4 3.4-7.9 5.3-13.9 5.7"/></svg>
+      </a>
+      <a href="#contact" class="ah-social-circle" aria-label="LinkedIn" data-magnetic>in</a>
+      <button type="button" class="ah-menu-btn" id="ah-menu-btn" data-magnetic aria-label="Toggle Menu">
+        <span class="ah-menu-btn__text">Menu</span>
+        <span class="ah-menu-btn__icon">
+          <span class="ah-menu-btn__lines"><span></span><span></span></span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Fullscreen Tree Menu Overlay -->
+  <aside class="ah-menu" id="ah-menu" aria-label="Fullscreen Menu">
+    <div class="ah-grain"></div>
+    <div class="ah-menu__grid">
+      <div class="ah-menu__primary">
+        <div class="ah-menu__row"><a href="#hero" class="ah-menu__link is-selected" data-tree="home"><span class="ah-menu__num">01</span><span class="ah-menu__label">Home</span><span class="ah-menu__plus">+</span></a></div>
+        <div class="ah-menu__row"><a href="#work" class="ah-menu__link" data-tree="work"><span class="ah-menu__num">02</span><span class="ah-menu__label">Work</span></a></div>
+        <div class="ah-menu__row"><a href="#about" class="ah-menu__link" data-tree="studio"><span class="ah-menu__num">03</span><span class="ah-menu__label">Studio</span></a></div>
+        <div class="ah-menu__row"><a href="#services" class="ah-menu__link" data-tree="services"><span class="ah-menu__num">04</span><span class="ah-menu__label">Services</span><span class="ah-menu__plus">+</span></a></div>
+        <div class="ah-menu__row"><a href="#journal" class="ah-menu__link" data-tree="journal"><span class="ah-menu__num">05</span><span class="ah-menu__label">Journal</span><span class="ah-menu__plus">+</span></a></div>
+        <div class="ah-menu__row"><a href="#team" class="ah-menu__link" data-tree="careers"><span class="ah-menu__num">06</span><span class="ah-menu__label">Careers</span></a></div>
+        <div class="ah-menu__row"><a href="#contact" class="ah-menu__link" data-tree="contact"><span class="ah-menu__num">07</span><span class="ah-menu__label">Contact</span></a></div>
+        <div class="ah-menu__row"><a href="#process" class="ah-menu__link" data-tree="pages"><span class="ah-menu__num">08</span><span class="ah-menu__label">Pages</span><span class="ah-menu__plus">+</span></a></div>
+      </div>
+
+      <div class="ah-menu__subpanel">
+        <div class="ah-menu__subhead" id="ah-menu-subhead">HOME <sup>2</sup></div>
+        <div class="ah-menu__sublist" id="ah-menu-sublist"></div>
+      </div>
+    </div>
+
+    <div class="ah-menu__footer">
+      <div><a href="mailto:hello@animo.studio">hello@animo.studio</a> · Dhaka — Worldwide</div>
+      <div>Level 5, 12 Studio Lane, Gulshan, Dhaka 1212</div>
+    </div>
+  </aside>
+
+  <main class="ah-main-content">
+
+    <!-- ================================================================
+         HERO
+         ================================================================ -->
+    <section class="ah-hero-wrap" id="hero">
+      <canvas class="ah-hero-gl" id="ah-hero-gl" aria-hidden="true"></canvas>
+      <div class="ah-grain"></div>
+
+      <div class="ah-container">
+        <div class="ah-hero__grid">
+
+          <!-- Left Column -->
+          <div class="ah-hero__content">
+            <div class="ah-eyebrow-pill">
+              <span class="ah-status-dot"></span>
+              <span>Booking Q4 2026 — two slots left</span>
+            </div>
+
+            <h1 class="ah-hero__h1">
+              <span class="ah-hero__line">We build brands</span>
+              <span class="ah-hero__line">that <em class="ah-serif-accent">refuse</em> to</span>
+              <span class="ah-hero__line">be <em class="ah-serif-accent ah-hero__ignored">ignored.
+                <svg class="ah-swoosh" viewBox="0 0 260 28" preserveAspectRatio="none" aria-hidden="true">
+                  <path pathLength="1" d="M4 18 C 72 6, 178 4, 254 13" />
+                  <path pathLength="1" d="M26 24 C 110 15, 188 15, 240 20" />
+                </svg>
+              </em></span>
+            </h1>
+
+            <p class="ah-hero__lead">
+              An independent design &amp; technology studio. We shape identities, products and immersive web experiences for founders who would rather be remembered than blend in.
+            </p>
+
+            <div class="ah-hero__ctas">
+              <button type="button" class="ah-btn ah-btn--ember" data-magnetic data-modal-open="modal-project">
+                <span>Start a project</span>
+                <span class="ah-btn__icon">↗</span>
+              </button>
+              <button type="button" class="ah-btn ah-btn--glass" data-magnetic data-modal-open="modal-showreel">
+                <span class="ah-btn__icon">▶</span>
+                <span>Watch showreel</span>
+              </button>
+            </div>
+
+            <div class="ah-proof">
+              <div class="ah-avatars" aria-hidden="true">
+                <span>SR</span>
+                <span>MK</span>
+                <span>AL</span>
+                <span>+</span>
+              </div>
+              <p class="ah-proof__text">
+                <strong>4.9/5</strong> from 120+ founders and product teams worldwide
+              </p>
+            </div>
+          </div>
+
+          <!-- Center-Right Arch Portrait -->
+          <div class="ah-portrait">
+            <div class="ah-portrait__glow"></div>
+            <div class="ah-portrait__outer">
+              <div class="ah-portrait__frame ah-duo">
+                <img
+                  src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=900&q=80"
+                  alt="Animo Studio creative portrait"
+                />
+              </div>
+              <a href="#about" class="ah-stamp ah-portrait__stamp" data-magnetic aria-label="Scroll to About the studio">
+                <svg class="ah-stamp__ring" viewBox="0 0 120 120" aria-hidden="true">
+                  <defs>
+                    <path id="heroStampPath" d="M60,60 m-42,0 a42,42 0 1,1 84,0 a42,42 0 1,1 -84,0" />
+                  </defs>
+                  <text>
+                    <textPath href="#heroStampPath">INDEPENDENT STUDIO • EST. 2014 • WORLDWIDE • </textPath>
+                  </text>
+                </svg>
+                <span class="ah-stamp__core">↗</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Sidebar -->
+          <div class="ah-side">
+            <div class="ah-story" id="ah-story" role="button" tabindex="0" aria-label="Cycle studio highlights">
+              <div class="ah-story__bars">
+                <span class="ah-story__bar"><i></i></span>
+                <span class="ah-story__bar"><i></i></span>
+                <span class="ah-story__bar"><i></i></span>
+              </div>
+              <div class="ah-story__orb"></div>
+              <div class="ah-story__slides">
+                <div class="ah-story__slide is-active">
+                  <div class="ah-story__num"><span data-count="230">230</span><sup>+</sup></div>
+                  <p class="ah-story__caption">Launches shipped across 24 countries.</p>
+                  <div class="ah-story__hint">Tap to advance →</div>
+                </div>
+                <div class="ah-story__slide">
+                  <div class="ah-story__num">12<sup>yrs</sup></div>
+                  <p class="ah-story__caption">Senior-only studio, founder-led since 2014.</p>
+                  <div class="ah-story__hint">Tap to advance →</div>
+                </div>
+                <div class="ah-story__slide">
+                  <div class="ah-story__num">38<sup>×</sup></div>
+                  <p class="ah-story__caption">Site of the Day &amp; craft awards across WebGL.</p>
+                  <div class="ah-story__hint">Tap to advance →</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="ah-partners">
+              <div class="ah-partners__head">
+                <span>Trusted by teams at</span>
+                <span>→</span>
+              </div>
+              <div class="ah-partners__track-wrap">
+                <div class="ah-partners__track">
+                  <span>Northwind</span><span>·</span><span>LUMEN</span><span>·</span><span>halcyon.</span><span>·</span><span>ORBIT°</span><span>·</span>
+                  <span>Northwind</span><span>·</span><span>LUMEN</span><span>·</span><span>halcyon.</span><span>·</span><span>ORBIT°</span><span>·</span>
+                </div>
+                <div class="ah-partners__track ah-partners__track--rev">
+                  <span>Mirage</span><span>·</span><span>KOVA</span><span>·</span><span>Vertex&amp;Co</span><span>·</span><span>SOLACE</span><span>·</span>
+                  <span>Mirage</span><span>·</span><span>KOVA</span><span>·</span><span>Vertex&amp;Co</span><span>·</span><span>SOLACE</span><span>·</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Bottom Giant Outlined Watermark -->
+      <div class="ah-bigtype" aria-hidden="true">
+        <div class="ah-bigtype__track">
+          <span>Brand</span><span class="ah-bigtype__star">✦</span>
+          <span>Digital</span><span class="ah-bigtype__star">✦</span>
+          <span>Motion</span><span class="ah-bigtype__star">✦</span>
+          <span>Spatial</span><span class="ah-bigtype__star">✦</span>
+          <span>Brand</span><span class="ah-bigtype__star">✦</span>
+          <span>Digital</span><span class="ah-bigtype__star">✦</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         (01) ABOUT + CROSSED DIAGONAL MARQUEE
+         ================================================================ -->
+    <section class="ah-about" id="about">
+      <div class="ah-grain"></div>
+      <div class="ah-container">
+        <div class="ah-section-head">
+          <div class="ah-label"><span class="ah-label__num">(01)</span><span>About the studio</span></div>
+          <div class="ah-rule"></div>
+          <div class="ah-section-meta">Since 2014 — Dhaka / Worldwide</div>
+        </div>
+
+        <p class="ah-statement">
+          <span class="ah-sw">We</span> <span class="ah-sw">are</span> <span class="ah-sw">a</span> <span class="ah-sw">small,</span> <span class="ah-sw">senior</span> <span class="ah-sw">team</span> <span class="ah-sw">of</span>
+          <span class="ah-inline-pill">Crafted</span>
+          <span class="ah-sw">designers,</span> <span class="ah-sw">engineers</span> <span class="ah-sw">and</span> <span class="ah-sw">storytellers</span> <span class="ah-sw">—</span>
+          <span class="ah-sw">turning</span> <span class="ah-sw">bold</span> <span class="ah-sw">ideas</span> <span class="ah-sw">into</span> <span class="ah-sw">brands</span> <span class="ah-sw">people</span>
+          <span class="ah-inline-pill">WebGL + Motion</span>
+          <span class="ah-sw">feel</span> <span class="ah-sw">long</span> <span class="ah-sw">before</span> <span class="ah-sw">they</span> <span class="ah-sw">understand</span> <span class="ah-sw">them.</span>
+        </p>
+
+        <div class="ah-about__grid">
+          <!-- Left Visual Arch + WebGL Scene #2 -->
+          <div style="position: relative;">
+            <a href="#work" class="ah-stamp ah-about__stamp" data-magnetic aria-label="View selected work">
+              <svg class="ah-stamp__ring" viewBox="0 0 120 120" aria-hidden="true">
+                <defs>
+                  <path id="aboutStampPath" d="M60,60 m-42,0 a42,42 0 1,1 84,0 a42,42 0 1,1 -84,0" />
+                </defs>
+                <text>
+                  <textPath href="#aboutStampPath">SENIOR CRAFT • ZERO HANDOFFS • SINCE 2014 • </textPath>
+                </text>
+              </svg>
+              <span class="ah-stamp__core">↗</span>
+            </a>
+
+            <div class="ah-about__arch">
+              <canvas class="ah-about-gl" id="ah-about-gl" aria-hidden="true"></canvas>
+
+              <div class="ah-ticker">
+                <div class="ah-ticker__label"><span class="ah-status-dot"></span><span>Currently crafting</span></div>
+                <div class="ah-ticker__window">
+                  <div class="ah-ticker__item is-active"><strong>Northwind</strong><span>Brand system</span></div>
+                  <div class="ah-ticker__item"><strong>LUMEN</strong><span>Web platform</span></div>
+                  <div class="ah-ticker__item"><strong>ORBIT°</strong><span>3D product launch</span></div>
+                  <div class="ah-ticker__item"><strong>halcyon.</strong><span>Motion identity</span></div>
+                </div>
+              </div>
+
+              <div class="ah-about__est">
+                <small>EST.</small>
+                <strong data-count="2014" data-count-start="2000">2014</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Content -->
+          <div>
+            <p class="ah-about__lead">
+              No account managers, no hand-offs to juniors. You work directly with the people designing and building your product — from the first strategy workshop to the final line of code.
+            </p>
+
+            <div class="ah-values">
+              <div class="ah-value">
+                <span class="ah-value__num">01</span>
+                <div class="ah-value__body">
+                  <h3>Strategy before pixels</h3>
+                  <p>Every project starts with the story — who you are, who you serve and why it matters.</p>
+                </div>
+                <span class="ah-value__arrow">↗</span>
+                <div class="ah-value__line"></div>
+              </div>
+
+              <div class="ah-value">
+                <span class="ah-value__num">02</span>
+                <div class="ah-value__body">
+                  <h3>Craft in every frame</h3>
+                  <p>Type, motion and code get the same obsessive attention. Details are the design.</p>
+                </div>
+                <span class="ah-value__arrow">↗</span>
+                <div class="ah-value__line"></div>
+              </div>
+
+              <div class="ah-value">
+                <span class="ah-value__num">03</span>
+                <div class="ah-value__body">
+                  <h3>Built to perform</h3>
+                  <p>Beautiful is the baseline. We measure success in speed, conversion and growth.</p>
+                </div>
+                <span class="ah-value__arrow">↗</span>
+                <div class="ah-value__line"></div>
+              </div>
+            </div>
+
+            <div class="ah-stats-row">
+              <div class="ah-stat">
+                <div class="ah-stat__val"><span data-count="12">12</span><span class="ah-stat__unit">yrs</span></div>
+                <div class="ah-stat__label">Crafting brands</div>
+              </div>
+              <div class="ah-stat">
+                <div class="ah-stat__val"><span data-count="230">230</span><sup>+</sup></div>
+                <div class="ah-stat__label">Projects launched</div>
+              </div>
+              <div class="ah-stat">
+                <div class="ah-stat__val"><span data-count="24">24</span><sup>+</sup></div>
+                <div class="ah-stat__label">Countries served</div>
+              </div>
+            </div>
+
+            <div class="ah-about__ctas">
+              <a href="#team" class="ah-btn ah-btn--ember" data-magnetic>
+                <span>Meet the team</span>
+                <span class="ah-btn__icon">↗</span>
+              </a>
+              <a href="#process" class="ah-link">
+                <span>Our process</span>
+                <span class="ah-link__arrow">→</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Crossed Diagonal Capabilities Band -->
+      <div class="ah-band" aria-hidden="true">
+        <div class="ah-ribbon ah-ribbon--back">
+          <div class="ah-ribbon__track">
+            <span>Brands that last</span><span>✦</span><span>Design that moves</span><span>✦</span><span>Code that flies</span><span>✦</span><span>Stories that stick</span><span>✦</span>
+            <span>Brands that last</span><span>✦</span><span>Design that moves</span><span>✦</span><span>Code that flies</span><span>✦</span><span>Stories that stick</span><span>✦</span>
+          </div>
+        </div>
+        <div class="ah-ribbon ah-ribbon--front">
+          <div class="ah-ribbon__track">
+            <span>Brand Strategy</span><span>✦</span><span>Visual Identity</span><span>✦</span><span>Web Design</span><span>✦</span><span>Development</span><span>✦</span><span>Motion</span><span>✦</span><span>3D &amp; WebGL</span><span>✦</span>
+            <span>Brand Strategy</span><span>✦</span><span>Visual Identity</span><span>✦</span><span>Web Design</span><span>✦</span><span>Development</span><span>✦</span><span>Motion</span><span>✦</span><span>3D &amp; WebGL</span><span>✦</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         (02) SERVICES & (03) PROCESS
+         ================================================================ -->
+    <section class="ah-services" id="services">
+      <canvas class="ah-services-gl" id="ah-services-gl" aria-hidden="true"></canvas>
+
+      <div class="ah-container">
+        <div class="ah-section-head">
+          <div class="ah-label"><span class="ah-label__num">(02)</span><span>Services</span></div>
+          <div class="ah-rule"></div>
+          <div class="ah-section-meta">Five disciplines — one team</div>
+        </div>
+
+        <div class="ah-services__intro">
+          <h2 class="ah-h2">Everything your brand needs to <em class="ah-serif-accent">stand out —</em> under one roof.</h2>
+          <div class="ah-services__aside">
+            <p>Pick one discipline or the full stack. Every engagement is led by senior people and shaped around the outcome, not the hours.</p>
+            <button type="button" class="ah-btn ah-btn--outline" data-magnetic data-modal-open="modal-project">
+              <span>↓ Capabilities deck</span>
+            </button>
+            <a href="#process" class="ah-link"><span>Explore all services</span><span class="ah-link__arrow">→</span></a>
+          </div>
+        </div>
+
+        <div class="ah-svc__list">
+          <article class="ah-svc__item is-open">
+            <button type="button" class="ah-svc__head" aria-expanded="true">
+              <span class="ah-svc__num">01</span>
+              <span class="ah-svc__title">Brand Strategy</span>
+              <span class="ah-svc__tags">
+                <span class="ah-chip">Research</span><span class="ah-chip">Positioning</span><span class="ah-chip">Naming</span>
+              </span>
+              <span class="ah-svc__toggle">+</span>
+            </button>
+            <div class="ah-svc__panel">
+              <div class="ah-svc__panel-inner">
+                <div class="ah-svc__panel-grid">
+                  <p class="ah-svc__desc">We dig into your market, audience and ambitions to find the one idea your brand can own — then build everything on top of it.</p>
+                  <div>
+                    <div class="ah-svc__deliv-title">Deliverables</div>
+                    <div class="ah-svc__delivs">
+                      <span class="ah-chip">Brand audit</span><span class="ah-chip">Audience research</span><span class="ah-chip">Positioning</span><span class="ah-chip">Messaging</span><span class="ah-chip">Naming</span>
+                    </div>
+                  </div>
+                  <div class="ah-svc__time">3–5 weeks</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="ah-svc__item">
+            <button type="button" class="ah-svc__head" aria-expanded="false">
+              <span class="ah-svc__num">02</span>
+              <span class="ah-svc__title">Visual Identity</span>
+              <span class="ah-svc__tags">
+                <span class="ah-chip">Logo</span><span class="ah-chip">Typography</span><span class="ah-chip">Guidelines</span>
+              </span>
+              <span class="ah-svc__toggle">+</span>
+            </button>
+            <div class="ah-svc__panel">
+              <div class="ah-svc__panel-inner">
+                <div class="ah-svc__panel-grid">
+                  <p class="ah-svc__desc">Distinctive identity systems that stay recognisable everywhere — from a 16px favicon to a six-metre billboard.</p>
+                  <div>
+                    <div class="ah-svc__deliv-title">Deliverables</div>
+                    <div class="ah-svc__delivs">
+                      <span class="ah-chip">Logo system</span><span class="ah-chip">Colour &amp; type</span><span class="ah-chip">Brand guidelines</span><span class="ah-chip">Packaging</span><span class="ah-chip">Art direction</span>
+                    </div>
+                  </div>
+                  <div class="ah-svc__time">4–6 weeks</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="ah-svc__item">
+            <button type="button" class="ah-svc__head" aria-expanded="false">
+              <span class="ah-svc__num">03</span>
+              <span class="ah-svc__title">Web Design &amp; Dev</span>
+              <span class="ah-svc__tags">
+                <span class="ah-chip">UX / UI</span><span class="ah-chip">WordPress</span><span class="ah-chip">Headless</span>
+              </span>
+              <span class="ah-svc__toggle">+</span>
+            </button>
+            <div class="ah-svc__panel">
+              <div class="ah-svc__panel-inner">
+                <div class="ah-svc__panel-grid">
+                  <p class="ah-svc__desc">Fast, accessible, conversion-focused websites on WordPress, Webflow or headless stacks — designed pixel by pixel, engineered to scale.</p>
+                  <div>
+                    <div class="ah-svc__deliv-title">Deliverables</div>
+                    <div class="ah-svc__delivs">
+                      <span class="ah-chip">UX research</span><span class="ah-chip">UI design</span><span class="ah-chip">WordPress &amp; headless</span><span class="ah-chip">E-commerce</span><span class="ah-chip">Performance &amp; SEO</span>
+                    </div>
+                  </div>
+                  <div class="ah-svc__time">6–10 weeks</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="ah-svc__item">
+            <button type="button" class="ah-svc__head" aria-expanded="false">
+              <span class="ah-svc__num">04</span>
+              <span class="ah-svc__title">Motion &amp; 3D</span>
+              <span class="ah-svc__tags">
+                <span class="ah-chip">Animation</span><span class="ah-chip">WebGL</span><span class="ah-chip">3D</span>
+              </span>
+              <span class="ah-svc__toggle">+</span>
+            </button>
+            <div class="ah-svc__panel">
+              <div class="ah-svc__panel-inner">
+                <div class="ah-svc__panel-grid">
+                  <p class="ah-svc__desc">Interfaces that move with intent. From micro-interactions to full WebGL experiences — motion that makes people stop scrolling.</p>
+                  <div>
+                    <div class="ah-svc__deliv-title">Deliverables</div>
+                    <div class="ah-svc__delivs">
+                      <span class="ah-chip">Motion identity</span><span class="ah-chip">Product animation</span><span class="ah-chip">WebGL &amp; Three.js</span><span class="ah-chip">3D visuals</span><span class="ah-chip">Showreels</span>
+                    </div>
+                  </div>
+                  <div class="ah-svc__time">3–8 weeks</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="ah-svc__item">
+            <button type="button" class="ah-svc__head" aria-expanded="false">
+              <span class="ah-svc__num">05</span>
+              <span class="ah-svc__title">Growth &amp; Digital</span>
+              <span class="ah-svc__tags">
+                <span class="ah-chip">SEO</span><span class="ah-chip">Content</span><span class="ah-chip">Analytics</span>
+              </span>
+              <span class="ah-svc__toggle">+</span>
+            </button>
+            <div class="ah-svc__panel">
+              <div class="ah-svc__panel-inner">
+                <div class="ah-svc__panel-grid">
+                  <p class="ah-svc__desc">Launch is the start line. We turn traffic into customers with data, experimentation and content that compounds.</p>
+                  <div>
+                    <div class="ah-svc__deliv-title">Deliverables</div>
+                    <div class="ah-svc__delivs">
+                      <span class="ah-chip">SEO</span><span class="ah-chip">Content strategy</span><span class="ah-chip">CRO &amp; A/B tests</span><span class="ah-chip">Analytics</span><span class="ah-chip">Social campaigns</span>
+                    </div>
+                  </div>
+                  <div class="ah-svc__time">Ongoing</div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- (03) Process — Pinned Horizontal Scroll -->
+      <div class="ah-process" id="process">
+        <div class="ah-container">
+          <div class="ah-process__shell">
+            <div class="ah-process__intro">
+              <div class="ah-label"><span class="ah-label__num">(03)</span><span>Process</span></div>
+              <h2>How we <em class="ah-serif-accent">work</em></h2>
+              <p>A clear, proven path from first call to launch — with weekly check-ins and zero surprises.</p>
+              <div class="ah-scroll-cue">Scroll to explore</div>
+            </div>
+
+            <div class="ah-process__viewport">
+              <div class="ah-process__track">
+                <div class="ah-proc-card">
+                  <div class="ah-proc-card__top">
+                    <div class="ah-proc-card__icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg></div>
+                    <div class="ah-proc-card__bgnum">01</div>
+                  </div>
+                  <div class="ah-proc-card__body">
+                    <h3>Discover</h3>
+                    <p>Workshops, interviews and research to understand your business, audience and competition.</p>
+                  </div>
+                  <div class="ah-proc-card__foot">
+                    <span class="ah-proc-pill">1–2 weeks</span>
+                    <span class="ah-proc-tags">Workshops · Research</span>
+                  </div>
+                </div>
+
+                <div class="ah-proc-card">
+                  <div class="ah-proc-card__top">
+                    <div class="ah-proc-card__icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg></div>
+                    <div class="ah-proc-card__bgnum">02</div>
+                  </div>
+                  <div class="ah-proc-card__body">
+                    <h3>Define</h3>
+                    <p>Strategy, positioning and site architecture — a sharp brief everyone signs off on.</p>
+                  </div>
+                  <div class="ah-proc-card__foot">
+                    <span class="ah-proc-pill">1–2 weeks</span>
+                    <span class="ah-proc-tags">Strategy · Sitemap</span>
+                  </div>
+                </div>
+
+                <div class="ah-proc-card">
+                  <div class="ah-proc-card__top">
+                    <div class="ah-proc-card__icon"><svg viewBox="0 0 24 24"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/></svg></div>
+                    <div class="ah-proc-card__bgnum">03</div>
+                  </div>
+                  <div class="ah-proc-card__body">
+                    <h3>Design</h3>
+                    <p>Concepts, design systems and interactive prototypes you can click, feel and test.</p>
+                  </div>
+                  <div class="ah-proc-card__foot">
+                    <span class="ah-proc-pill">2–4 weeks</span>
+                    <span class="ah-proc-tags">Concepts · Prototypes</span>
+                  </div>
+                </div>
+
+                <div class="ah-proc-card">
+                  <div class="ah-proc-card__top">
+                    <div class="ah-proc-card__icon"><svg viewBox="0 0 24 24"><path d="M8 9l-4 3 4 3M16 9l4 3-4 3M13.5 6l-3 12"/></svg></div>
+                    <div class="ah-proc-card__bgnum">04</div>
+                  </div>
+                  <div class="ah-proc-card__body">
+                    <h3>Develop</h3>
+                    <p>Clean, performant builds with motion baked in — tested on every device that matters.</p>
+                  </div>
+                  <div class="ah-proc-card__foot">
+                    <span class="ah-proc-pill">3–6 weeks</span>
+                    <span class="ah-proc-tags">Build · QA</span>
+                  </div>
+                </div>
+
+                <div class="ah-proc-card">
+                  <div class="ah-proc-card__top">
+                    <div class="ah-proc-card__icon"><svg viewBox="0 0 24 24"><path d="M12 2L19 9l-7 13L5 9l7-7z"/><circle cx="12" cy="10" r="2"/></svg></div>
+                    <div class="ah-proc-card__bgnum">05</div>
+                  </div>
+                  <div class="ah-proc-card__body">
+                    <h3>Launch &amp; grow</h3>
+                    <p>Go-live, training and handover — then we keep optimising with real data.</p>
+                  </div>
+                  <div class="ah-proc-card__foot">
+                    <span class="ah-proc-pill">Ongoing</span>
+                    <span class="ah-proc-tags">Launch · Optimise</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="ah-process__bottom">
+            <div class="ah-process__counter"><strong id="ah-process-current">01</strong> <span>/ 05</span></div>
+            <div class="ah-process__bar-track"><div class="ah-process__bar"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Services CTA Band -->
+      <div class="ah-svc-cta">
+        <div class="ah-container">
+          <div class="ah-svc-cta__box">
+            <div>
+              <div class="ah-svc-cta__eyebrow">Have a project in mind?</div>
+              <h3 class="ah-svc-cta__h">Let's make it <em class="ah-serif-accent ah-serif-accent--ember">unforgettable.</em></h3>
+              <a href="mailto:hello@animo.studio" class="ah-link"><span>hello@animo.studio</span><span class="ah-link__arrow">→</span></a>
+            </div>
+            <button type="button" class="ah-stamp ah-stamp--lg" data-magnetic data-modal-open="modal-project" aria-label="Start a project">
+              <svg class="ah-stamp__ring" viewBox="0 0 120 120" aria-hidden="true">
+                <defs><path id="ctaStampPath" d="M60,60 m-42,0 a42,42 0 1,1 84,0 a42,42 0 1,1 -84,0" /></defs>
+                <text><textPath href="#ctaStampPath">START A PROJECT • START A PROJECT • </textPath></text>
+              </svg>
+              <span class="ah-stamp__core">↗</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         (04) SELECTED WORK — STICKY OVERLAPPING STACK & INFINITE REEL
+         ================================================================ -->
+    <section class="ah-work" id="work">
+      <div class="ah-container">
+        <div class="ah-section-head">
+          <div class="ah-label"><span class="ah-label__num">(04)</span><span>Selected work</span></div>
+          <div class="ah-rule"></div>
+          <div class="ah-section-meta">2019 — 2026</div>
+        </div>
+
+        <div class="ah-work__intro">
+          <h2 class="ah-h2">Work that moves people.<span class="ah-work__count">(12)</span></h2>
+          <p class="ah-work__hint">Hover a project to see it in full colour.</p>
+        </div>
+
+        <div class="ah-stack" id="ah-stack">
+          <!-- Card 01 -->
+          <article class="ah-proj" data-cursor-label="Explore">
+            <div class="ah-proj__media">
+              <div class="ah-proj__duo ah-duo"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1400&q=80" alt="Northwind fintech platform" /></div>
+              <div class="ah-proj__color"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1400&q=80" alt="" /></div>
+            </div>
+            <div class="ah-proj__scrim"></div>
+            <div class="ah-proj__ui">
+              <div class="ah-proj__top">
+                <div class="ah-proj__idx">01 <span>/ 04</span></div>
+                <div class="ah-proj__tags">
+                  <span class="ah-proj__tag">Fintech</span><span class="ah-proj__tag">Rebrand</span><span class="ah-proj__tag">Mobile app</span><span class="ah-proj__tag ah-proj__tag--year">2026</span>
+                </div>
+              </div>
+              <div class="ah-proj__bottom">
+                <div>
+                  <div class="ah-proj__client">Northwind</div>
+                  <h3 class="ah-proj__title">Banking that feels <em class="ah-serif-accent">human.</em></h3>
+                </div>
+                <div class="ah-proj__metrics">
+                  <div class="ah-metric"><strong><span data-count="214">214</span>%</strong><span>More app sign-ups</span></div>
+                  <div class="ah-metric"><strong><span data-count="4.8" data-decimals="1">4.8</span>★</strong><span>Store rating</span></div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 02 -->
+          <article class="ah-proj" data-cursor-label="Explore">
+            <div class="ah-proj__media">
+              <div class="ah-proj__duo ah-duo"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80" alt="LUMEN Architects space" /></div>
+              <div class="ah-proj__color"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80" alt="" /></div>
+            </div>
+            <div class="ah-proj__scrim"></div>
+            <div class="ah-proj__ui">
+              <div class="ah-proj__top">
+                <div class="ah-proj__idx">02 <span>/ 04</span></div>
+                <div class="ah-proj__tags">
+                  <span class="ah-proj__tag">Architecture</span><span class="ah-proj__tag">Website</span><span class="ah-proj__tag">WebGL</span><span class="ah-proj__tag ah-proj__tag--year">2025</span>
+                </div>
+              </div>
+              <div class="ah-proj__bottom">
+                <div>
+                  <div class="ah-proj__client">LUMEN Architects</div>
+                  <h3 class="ah-proj__title">Spaces you can walk <em class="ah-serif-accent">through online.</em></h3>
+                </div>
+                <div class="ah-proj__metrics">
+                  <div class="ah-metric"><strong><span data-count="3">3</span>×</strong><span>Longer sessions</span></div>
+                  <div class="ah-metric"><strong><span data-count="62">62</span>%</strong><span>More enquiries</span></div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 03 -->
+          <article class="ah-proj" data-cursor-label="Explore">
+            <div class="ah-proj__media">
+              <div class="ah-proj__duo ah-duo"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1400&q=80" alt="halcyon dining room" /></div>
+              <div class="ah-proj__color"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1400&q=80" alt="" /></div>
+            </div>
+            <div class="ah-proj__scrim"></div>
+            <div class="ah-proj__ui">
+              <div class="ah-proj__top">
+                <div class="ah-proj__idx">03 <span>/ 04</span></div>
+                <div class="ah-proj__tags">
+                  <span class="ah-proj__tag">Hospitality</span><span class="ah-proj__tag">Identity</span><span class="ah-proj__tag">Motion</span><span class="ah-proj__tag ah-proj__tag--year">2025</span>
+                </div>
+              </div>
+              <div class="ah-proj__bottom">
+                <div>
+                  <div class="ah-proj__client">halcyon.</div>
+                  <h3 class="ah-proj__title">A dining room with <em class="ah-serif-accent">a pulse.</em></h3>
+                </div>
+                <div class="ah-proj__metrics">
+                  <div class="ah-metric"><strong><span data-count="92">92</span>%</strong><span>Tables booked online</span></div>
+                  <div class="ah-metric"><strong><span data-count="4">4</span></strong><span>New locations</span></div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 04 -->
+          <article class="ah-proj" data-cursor-label="Explore">
+            <div class="ah-proj__media">
+              <div class="ah-proj__duo ah-duo"><img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1400&q=80" alt="ORBIT 3D product launch" /></div>
+              <div class="ah-proj__color"><img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1400&q=80" alt="" /></div>
+            </div>
+            <div class="ah-proj__scrim"></div>
+            <div class="ah-proj__ui">
+              <div class="ah-proj__top">
+                <div class="ah-proj__idx">04 <span>/ 04</span></div>
+                <div class="ah-proj__tags">
+                  <span class="ah-proj__tag">Tech</span><span class="ah-proj__tag">3D launch</span><span class="ah-proj__tag">Campaign</span><span class="ah-proj__tag ah-proj__tag--year">2024</span>
+                </div>
+              </div>
+              <div class="ah-proj__bottom">
+                <div>
+                  <div class="ah-proj__client">ORBIT°</div>
+                  <h3 class="ah-proj__title">Launching a world, <em class="ah-serif-accent">not a product.</em></h3>
+                </div>
+                <div class="ah-proj__metrics">
+                  <div class="ah-metric"><strong>1M+</strong><span>Launch-week visits</span></div>
+                  <div class="ah-metric"><strong><span data-count="38">38</span>%</strong><span>Pre-order conversion</span></div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- +8 More Projects Infinite Draggable Reel -->
+        <div class="ah-reel-wrap">
+          <div class="ah-reel__head">
+            <div class="ah-reel__title"><span>+8</span>More projects</div>
+            <div class="ah-reel__drag">← Drag to explore →</div>
+          </div>
+
+          <div class="ah-reel" id="ah-reel" data-cursor-label="Drag">
+            <div class="ah-reel__track" id="ah-reel-track">
+              <div class="ah-reel-card"><div class="ah-reel-card__img ah-duo"><img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=700&q=80" alt="Sonora" /></div><h4>Sonora</h4><p>Audio · E-commerce</p></div>
+              <div class="ah-reel-card"><div class="ah-reel-card__img ah-duo"><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=700&q=80" alt="Tempo" /></div><h4>Tempo</h4><p>Wearables · Product site</p></div>
+              <div class="ah-reel-card"><div class="ah-reel-card__img ah-duo"><img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=700&q=80" alt="Kiln Coffee" /></div><h4>Kiln Coffee</h4><p>Café · Identity</p></div>
+              <div class="ah-reel-card"><div class="ah-reel-card__img ah-duo"><img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=700&q=80" alt="Threadline" /></div><h4>Threadline</h4><p>Fashion · Shopify</p></div>
+              <div class="ah-reel-card"><div class="ah-reel-card__img ah-duo"><img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=700&q=80" alt="Casa Nido" /></div><h4>Casa Nido</h4><p>Interiors · Website</p></div>
+              <div class="ah-reel-card"><div class="ah-reel-card__img ah-duo"><img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=700&q=80" alt="Nightshift" /></div><h4>Nightshift</h4><p>SaaS · Product design</p></div>
+              <div class="ah-reel-card"><div class="ah-reel-card__img ah-duo"><img src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=700&q=80" alt="Voltaic" /></div><h4>Voltaic</h4><p>Energy · Brand system</p></div>
+              <div class="ah-reel-card"><div class="ah-reel-card__img ah-duo"><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=700&q=80" alt="Meridian" /></div><h4>Meridian</h4><p>Finance · Web platform</p></div>
+            </div>
+          </div>
+
+          <div class="ah-work__cta">
+            <button type="button" class="ah-btn ah-btn--ember" data-magnetic data-modal-open="modal-project">
+              <span>View all projects</span>
+              <span class="ah-btn__icon">↗</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         (05) CLIENTS — 4x3 INTERACTIVE SVG WALL
+         ================================================================ -->
+    <section class="ah-clients" id="clients">
+      <div class="ah-container">
+        <div class="ah-section-head">
+          <div class="ah-label"><span class="ah-label__num">(05)</span><span>Clients</span></div>
+          <div class="ah-rule"></div>
+          <div class="ah-section-meta">Startups to global brands</div>
+        </div>
+
+        <div class="ah-clients__intro">
+          <h2 class="ah-h2">Trusted by teams<br />who <em class="ah-serif-accent">refuse</em> to blend in.</h2>
+          <div class="ah-clients__stats">
+            <div class="ah-stat-box"><strong><span data-count="120">120</span><span>+</span></strong><small>Brands shaped</small></div>
+            <div class="ah-stat-box"><strong><span data-count="4.9" data-decimals="1">4.9</span><span>/5</span></strong><small>Average rating</small></div>
+          </div>
+        </div>
+
+        <div class="ah-client-wall" id="ah-client-wall">
+          <a href="#work" class="ah-client">
+            <div class="ah-client__logo">
+              <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.8"><circle class="ah-draw" pathLength="1" cx="18" cy="18" r="14"/><path class="ah-draw" pathLength="1" d="M18 6l5 12-5 12-5-12 5-12z"/></svg>
+              <span class="ah-client__name">Northwind</span>
+            </div>
+            <div class="ah-client__meta"><span>Fintech</span><span>Case Study →</span></div>
+          </a>
+
+          <a href="#work" class="ah-client">
+            <div class="ah-client__logo">
+              <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.8"><circle class="ah-draw" pathLength="1" cx="18" cy="18" r="6"/><path class="ah-draw" pathLength="1" d="M18 3v5M18 28v5M3 18h5M28 18h5M7.4 7.4l3.5 3.5M25.1 25.1l3.5 3.5M28.6 7.4l-3.5 3.5M10.9 25.1l-3.5 3.5"/></svg>
+              <span class="ah-client__name" style="letter-spacing:0.18em;font-weight:600">LUMEN</span>
+            </div>
+            <div class="ah-client__meta"><span>Architecture</span><span>Case Study →</span></div>
+          </a>
+
+          <a href="#work" class="ah-client">
+            <div class="ah-client__logo">
+              <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.8"><path class="ah-draw" pathLength="1" d="M4 16c4-5 9-5 14 0s10 5 14 0"/><path class="ah-draw" pathLength="1" d="M4 23c4-5 9-5 14 0s10 5 14 0"/></svg>
+              <span class="ah-client__name ah-client__name--serif">halcyon.</span>
+            </div>
+            <div class="ah-client__meta"><span>Hospitality</span><span>Case Study →</span></div>
+          </a>
+
+          <a href="#work" class="ah-client">
+            <div class="ah-client__logo">
+              <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.8">
+                <ellipse class="ah-draw" pathLength="1" cx="18" cy="18" rx="14" ry="6" transform="rotate(-24 18 18)"/>
+                <circle cx="18" cy="18" r="3" fill="currentColor"/>
+                <circle r="2.2" fill="#ff5a2a"><animateMotion dur="3.6s" repeatCount="indefinite" path="M5,23 A14,6 -24 1 1 31,13 A14,6 -24 1 1 5,23"/></circle>
+              </svg>
+              <span class="ah-client__name">ORBIT°</span>
+            </div>
+            <div class="ah-client__meta"><span>3D Hardware</span><span>Case Study →</span></div>
+          </a>
+
+          <a href="#work" class="ah-client">
+            <div class="ah-client__logo">
+              <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.8"><path class="ah-draw" pathLength="1" d="M4 24c6-7 10-7 14 0s8 7 14 0"/><path class="ah-draw" pathLength="1" d="M6 29h24"/><circle class="ah-draw" pathLength="1" cx="22" cy="11" r="3.5"/></svg>
+              <span class="ah-client__name ah-client__name--serif">Mirage</span>
+            </div>
+            <div class="ah-client__meta"><span>Luxury</span><span>Case Study →</span></div>
+          </a>
+
+          <a href="#work" class="ah-client">
+            <div class="ah-client__logo">
+              <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.8"><polygon class="ah-draw" pathLength="1" points="18,4 30,11 30,25 18,32 6,25 6,11"/><path class="ah-draw" pathLength="1" d="M14 12v12M14 18l8-6M16 17l6 7"/></svg>
+              <span class="ah-client__name">KOVA</span>
+            </div>
+            <div class="ah-client__meta"><span>Robotics</span><span>Case Study →</span></div>
+          </a>
+
+          <a href="#work" class="ah-client">
+            <div class="ah-client__logo">
+              <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.8"><polygon class="ah-draw" pathLength="1" points="18,5 31,29 5,29"/></svg>
+              <span class="ah-client__name">Vertex&amp;Co</span>
+            </div>
+            <div class="ah-client__meta"><span>Venture</span><span>Case Study →</span></div>
+          </a>
+
+          <a href="#work" class="ah-client">
+            <div class="ah-client__logo">
+              <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.8"><path class="ah-draw" pathLength="1" d="M22 6a12 12 0 1 0 8 20 10 10 0 1 1-8-20z"/><path d="M25 9v4M23 11h4" stroke="#ff5a2a"/></svg>
+              <span class="ah-client__name" style="letter-spacing:0.14em">SOLACE</span>
+            </div>
+            <div class="ah-client__meta"><span>Wellness</span><span>Case Study →</span></div>
+          </a>
+
+          <a href="#work" class="ah-client">
+            <div class="ah-client__logo">
+              <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.8"><path class="ah-draw" pathLength="1" d="M7 14v8M12 9v18M17 5v26M22 10v16M27 15v6"/></svg>
+              <span class="ah-client__name">Sonora</span>
+            </div>
+            <div class="ah-client__meta"><span>Audio</span><span>Case Study →</span></div>
+          </a>
+
+          <a href="#work" class="ah-client">
+            <div class="ah-client__logo">
+              <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.8"><circle class="ah-draw" pathLength="1" cx="18" cy="18" r="13"/><path class="ah-draw" pathLength="1" d="M18 10v8l6 4"/></svg>
+              <span class="ah-client__name">Tempo</span>
+            </div>
+            <div class="ah-client__meta"><span>Wearables</span><span>Case Study →</span></div>
+          </a>
+
+          <a href="#work" class="ah-client">
+            <div class="ah-client__logo">
+              <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.8"><path class="ah-draw" pathLength="1" d="M20 4L8 20h9l-2 12 13-16h-9l1-12z"/></svg>
+              <span class="ah-client__name">Voltaic</span>
+            </div>
+            <div class="ah-client__meta"><span>Clean Energy</span><span>Case Study →</span></div>
+          </a>
+
+          <a href="mailto:hello@animo.studio" class="ah-client ah-client--cta" data-cursor-label="Say hi">
+            <span class="ah-client__plus">+</span>
+            <span class="ah-client__name">Your brand <em class="ah-serif-accent">next?</em></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         (06) TEAM — PINNED DECK -> FAN -> ROW + 3D FLIP CARDS
+         ================================================================ -->
+    <section class="ah-team" id="team">
+      <div class="ah-container">
+        <div class="ah-section-head">
+          <div class="ah-label"><span class="ah-label__num">(06)</span><span>Team</span></div>
+          <div class="ah-rule"></div>
+          <div class="ah-section-meta">12 people · 7 countries</div>
+        </div>
+
+        <div class="ah-team__intro">
+          <h2 class="ah-h2">The people behind <br />the <em class="ah-serif-accent">pixels.</em></h2>
+          <p>Small on purpose. Every person here is senior, hands-on and genuinely nice to work with. Tap a card to meet them.</p>
+        </div>
+
+        <div class="ah-team__stage">
+          <div class="ah-team__deck" id="ah-team-deck">
+
+            <!-- 01 -->
+            <div class="ah-member">
+              <div class="ah-member__card">
+                <div class="ah-member__face ah-member__front">
+                  <div class="ah-member__photo ah-duo"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80" alt="Rafi Karim" /></div>
+                  <div class="ah-member__top"><span class="ah-member__num">01</span><span class="ah-member__flipbtn">+</span></div>
+                  <div class="ah-member__info"><h3>Rafi Karim</h3><p>Founder · Creative Director</p></div>
+                </div>
+                <div class="ah-member__face ah-member__back">
+                  <div>
+                    <div class="ah-member__back-top"><span class="ah-member__badge">RK</span><span class="ah-member__flipbtn">×</span></div>
+                    <h4>Rafi Karim</h4>
+                    <div class="ah-member__role">Founder · Creative Director</div>
+                    <p class="ah-member__bio">Started Animo in a spare bedroom in 2014. Still sketches every hero concept on dot-grid paper first.</p>
+                  </div>
+                  <div class="ah-member__socials"><a href="#contact">in</a><a href="#contact">ig</a><a href="#contact">x</a></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 02 -->
+            <div class="ah-member">
+              <div class="ah-member__card">
+                <div class="ah-member__face ah-member__front">
+                  <div class="ah-member__photo ah-duo"><img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&q=80" alt="Nora Lindqvist" /></div>
+                  <div class="ah-member__top"><span class="ah-member__num">02</span><span class="ah-member__flipbtn">+</span></div>
+                  <div class="ah-member__info"><h3>Nora Lindqvist</h3><p>Design Director</p></div>
+                </div>
+                <div class="ah-member__face ah-member__back">
+                  <div>
+                    <div class="ah-member__back-top"><span class="ah-member__badge">NL</span><span class="ah-member__flipbtn">×</span></div>
+                    <h4>Nora Lindqvist</h4>
+                    <div class="ah-member__role">Design Director</div>
+                    <p class="ah-member__bio">Obsessed with Swiss editorial grids, custom display typography and brands with unmistakable silhouettes.</p>
+                  </div>
+                  <div class="ah-member__socials"><a href="#contact">in</a><a href="#contact">dr</a><a href="#contact">ig</a></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 03 -->
+            <div class="ah-member">
+              <div class="ah-member__card">
+                <div class="ah-member__face ah-member__front">
+                  <div class="ah-member__photo ah-duo"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80" alt="Mateo Ruiz" /></div>
+                  <div class="ah-member__top"><span class="ah-member__num">03</span><span class="ah-member__flipbtn">+</span></div>
+                  <div class="ah-member__info"><h3>Mateo Ruiz</h3><p>Head of Motion &amp; 3D</p></div>
+                </div>
+                <div class="ah-member__face ah-member__back">
+                  <div>
+                    <div class="ah-member__back-top"><span class="ah-member__badge">MR</span><span class="ah-member__flipbtn">×</span></div>
+                    <h4>Mateo Ruiz</h4>
+                    <div class="ah-member__role">Head of Motion &amp; 3D</div>
+                    <p class="ah-member__bio">Builds custom GLSL shaders, procedural motion systems and tactile 60fps interactions across WebGL &amp; Blender.</p>
+                  </div>
+                  <div class="ah-member__socials"><a href="#contact">vi</a><a href="#contact">ig</a><a href="#contact">x</a></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 04 -->
+            <div class="ah-member">
+              <div class="ah-member__card">
+                <div class="ah-member__face ah-member__front">
+                  <div class="ah-member__photo ah-duo"><img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=600&q=80" alt="Aisha Kapoor" /></div>
+                  <div class="ah-member__top"><span class="ah-member__num">04</span><span class="ah-member__flipbtn">+</span></div>
+                  <div class="ah-member__info"><h3>Aisha Kapoor</h3><p>Brand Strategist</p></div>
+                </div>
+                <div class="ah-member__face ah-member__back">
+                  <div>
+                    <div class="ah-member__back-top"><span class="ah-member__badge">AK</span><span class="ah-member__flipbtn">×</span></div>
+                    <h4>Aisha Kapoor</h4>
+                    <div class="ah-member__role">Brand Strategist</div>
+                    <p class="ah-member__bio">Turns messy founder visions into razor-sharp positioning and naming frameworks teams actually use.</p>
+                  </div>
+                  <div class="ah-member__socials"><a href="#contact">in</a><a href="#contact">md</a></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 05 -->
+            <div class="ah-member">
+              <div class="ah-member__card">
+                <div class="ah-member__face ah-member__front">
+                  <div class="ah-member__photo ah-duo"><img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=600&q=80" alt="Kenji Watanabe" /></div>
+                  <div class="ah-member__top"><span class="ah-member__num">05</span><span class="ah-member__flipbtn">+</span></div>
+                  <div class="ah-member__info"><h3>Kenji Watanabe</h3><p>Lead Developer</p></div>
+                </div>
+                <div class="ah-member__face ah-member__back">
+                  <div>
+                    <div class="ah-member__back-top"><span class="ah-member__badge">KW</span><span class="ah-member__flipbtn">×</span></div>
+                    <h4>Kenji Watanabe</h4>
+                    <div class="ah-member__role">Lead Developer</div>
+                    <p class="ah-member__bio">Creative engineer obsessed with Lighthouse 100s, clean architecture and buttery scroll physics.</p>
+                  </div>
+                  <div class="ah-member__socials"><a href="#contact">gh</a><a href="#contact">x</a><a href="#contact">in</a></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 06 -->
+            <div class="ah-member">
+              <div class="ah-member__card">
+                <div class="ah-member__face ah-member__front">
+                  <div class="ah-member__photo ah-duo"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=600&q=80" alt="Clara Moreau" /></div>
+                  <div class="ah-member__top"><span class="ah-member__num">06</span><span class="ah-member__flipbtn">+</span></div>
+                  <div class="ah-member__info"><h3>Clara Moreau</h3><p>Client Partner</p></div>
+                </div>
+                <div class="ah-member__face ah-member__back">
+                  <div>
+                    <div class="ah-member__back-top"><span class="ah-member__badge">CM</span><span class="ah-member__flipbtn">×</span></div>
+                    <h4>Clara Moreau</h4>
+                    <div class="ah-member__role">Client Partner</div>
+                    <p class="ah-member__bio">Keeps every sprint calm, transparent and joyful — bridging ambitious founders and our makers.</p>
+                  </div>
+                  <div class="ah-member__socials"><a href="#contact">in</a><a href="mailto:hello@animo.studio">@</a></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 07 Join -->
+            <div class="ah-member ah-member--join">
+              <div class="ah-member__card">
+                <div class="ah-member__face ah-member__front" style="padding: 18px;">
+                  <div class="ah-member__top" style="padding: 0;"><span class="ah-member__num">07</span><span class="ah-eyebrow-pill" style="margin:0;padding:4px 10px;font-size:11px"><span class="ah-status-dot"></span>3 open roles</span></div>
+                  <div style="margin-top:auto;">
+                    <div class="ah-member__join-title">You<span>?</span></div>
+                    <p style="font-size:13px;color:var(--ah-muted);margin-bottom:14px">Senior makers who love craft and WebGL.</p>
+                    <a href="#contact" class="ah-link" style="font-size:13.5px;color:var(--ah-ember)"><span>See careers</span><span class="ah-link__arrow">→</span></a>
+                  </div>
+                </div>
+                <div class="ah-member__face ah-member__back">
+                  <div>
+                    <div class="ah-member__back-top"><span class="ah-member__badge">+</span><span class="ah-member__flipbtn">×</span></div>
+                    <h4>Open Roles</h4>
+                    <div class="ah-member__role">Remote · Worldwide</div>
+                    <p class="ah-member__bio">• Senior Creative Dev<br/>• Motion &amp; 3D Designer<br/>• Brand Strategist</p>
+                  </div>
+                  <a href="mailto:hello@animo.studio" class="ah-link" style="font-size:13px"><span>Apply now</span><span class="ah-link__arrow">→</span></a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         (07) JOURNAL — 7-SLICE VENETIAN BLIND STAGE & AUTOPLAY LIST
+         ================================================================ -->
+    <section class="ah-journal" id="journal">
+      <div class="ah-container">
+        <div class="ah-section-head">
+          <div class="ah-label"><span class="ah-label__num">(07)</span><span>Journal</span></div>
+          <div class="ah-rule"></div>
+          <div class="ah-section-meta">Thoughts, process &amp; playbooks</div>
+        </div>
+
+        <div class="ah-journal__head">
+          <h2 class="ah-h2">Notes from the <em class="ah-serif-accent">studio.</em></h2>
+          <div class="ah-journal__controls">
+            <div class="ah-filters">
+              <button type="button" class="ah-filter is-active" data-filter="all">All <sup>5</sup></button>
+              <button type="button" class="ah-filter" data-filter="design">Design <sup>2</sup></button>
+              <button type="button" class="ah-filter" data-filter="tech">Tech <sup>1</sup></button>
+              <button type="button" class="ah-filter" data-filter="strategy">Strategy <sup>1</sup></button>
+              <button type="button" class="ah-filter" data-filter="culture">Culture <sup>1</sup></button>
+            </div>
+            <a href="#journal" class="ah-link"><span>All articles</span><span class="ah-link__arrow">→</span></a>
+          </div>
+        </div>
+
+        <div class="ah-journal__grid">
+          <!-- Left Stage -->
+          <div class="ah-stage-card">
+            <div style="position:relative;">
+              <span class="ah-stage__cat" id="ah-stage-cat">Design</span>
+              <div class="ah-slices" id="ah-slices"></div>
+            </div>
+            <div class="ah-stage__meta" id="ah-stage-meta">Sep 18, 2026 · 6 min read</div>
+            <h3 class="ah-stage__title" id="ah-stage-title">Why your design system needs a story, not just tokens</h3>
+            <p class="ah-stage__excerpt" id="ah-stage-excerpt">Tokens keep teams consistent, but narrative is what makes a brand unmistakably yours across every touchpoint.</p>
+            <div class="ah-stage__foot">
+              <div class="ah-author">
+                <span class="ah-author__avatar"><img id="ah-stage-avatar" src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=160&q=80" alt="Author" /></span>
+                <span id="ah-stage-author">Nora Lindqvist</span>
+              </div>
+              <a href="#journal" class="ah-link"><span>Read article</span><span class="ah-link__arrow">→</span></a>
+            </div>
+          </div>
+
+          <!-- Right Autoplay List -->
+          <div class="ah-jlist">
+            <div class="ah-jitem is-active" role="button" tabindex="0"
+              data-cat="Design" data-date="Sep 18, 2026" data-read="6 min read"
+              data-title="Why your design system needs a story, not just tokens"
+              data-excerpt="Tokens keep teams consistent, but narrative is what makes a brand unmistakably yours across every touchpoint."
+              data-author="Nora Lindqvist"
+              data-avatar="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=160&q=80"
+              data-img="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=1000&q=80">
+              <span class="ah-jitem__num">01</span>
+              <div>
+                <div class="ah-jitem__cat">Design</div>
+                <div class="ah-jitem__title">Why your design system needs a story, not just tokens</div>
+                <div class="ah-jitem__date">Sep 18, 2026 · 6 min read</div>
+              </div>
+              <span class="ah-jitem__arrow">→</span>
+              <span class="ah-jitem__bar"></span>
+            </div>
+
+            <div class="ah-jitem" role="button" tabindex="0"
+              data-cat="Tech" data-date="Sep 04, 2026" data-read="9 min read"
+              data-title="Headless WordPress in 2026: when it's actually worth it"
+              data-excerpt="Faster, safer, more flexible — but not always. A no-hype guide to when a headless build pays for itself, and when it doesn't."
+              data-author="Kenji Watanabe"
+              data-avatar="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=160&q=80"
+              data-img="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1000&q=80">
+              <span class="ah-jitem__num">02</span>
+              <div>
+                <div class="ah-jitem__cat">Tech</div>
+                <div class="ah-jitem__title">Headless WordPress in 2026: when it's actually worth it</div>
+                <div class="ah-jitem__date">Sep 04, 2026 · 9 min read</div>
+              </div>
+              <span class="ah-jitem__arrow">↗</span>
+              <span class="ah-jitem__bar"></span>
+            </div>
+
+            <div class="ah-jitem" role="button" tabindex="0"
+              data-cat="Strategy" data-date="Aug 21, 2026" data-read="5 min read"
+              data-title="The 90-minute workshop that saves most rebrands"
+              data-excerpt="Before a single typeface is chosen, one structured alignment session eliminates months of subjective back-and-forth."
+              data-author="Aisha Kapoor"
+              data-avatar="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=160&q=80"
+              data-img="https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=1000&q=80">
+              <span class="ah-jitem__num">03</span>
+              <div>
+                <div class="ah-jitem__cat">Strategy</div>
+                <div class="ah-jitem__title">The 90-minute workshop that saves most rebrands</div>
+                <div class="ah-jitem__date">Aug 21, 2026 · 5 min read</div>
+              </div>
+              <span class="ah-jitem__arrow">↗</span>
+              <span class="ah-jitem__bar"></span>
+            </div>
+
+            <div class="ah-jitem" role="button" tabindex="0"
+              data-cat="Design" data-date="Aug 07, 2026" data-read="7 min read"
+              data-title="Motion with meaning: 7 rules we animate by"
+              data-excerpt="Good motion clarifies state, guides attention and conveys physical weight — never decoration for its own sake."
+              data-author="Mateo Ruiz"
+              data-avatar="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=160&q=80"
+              data-img="https://images.unsplash.com/photo-1618005198919-d3d4b5a92ead?auto=format&fit=crop&w=1000&q=80">
+              <span class="ah-jitem__num">04</span>
+              <div>
+                <div class="ah-jitem__cat">Design</div>
+                <div class="ah-jitem__title">Motion with meaning: 7 rules we animate by</div>
+                <div class="ah-jitem__date">Aug 07, 2026 · 7 min read</div>
+              </div>
+              <span class="ah-jitem__arrow">↗</span>
+              <span class="ah-jitem__bar"></span>
+            </div>
+
+            <div class="ah-jitem" role="button" tabindex="0"
+              data-cat="Culture" data-date="Jul 24, 2026" data-read="4 min read"
+              data-title="How (and why) we stay a small studio on purpose"
+              data-excerpt="Twelve senior people beat a bloated agency hierarchy on speed, taste and accountability every single time."
+              data-author="Rafi Karim"
+              data-avatar="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=160&q=80"
+              data-img="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1000&q=80">
+              <span class="ah-jitem__num">05</span>
+              <div>
+                <div class="ah-jitem__cat">Culture</div>
+                <div class="ah-jitem__title">How (and why) we stay a small studio on purpose</div>
+                <div class="ah-jitem__date">Jul 24, 2026 · 4 min read</div>
+              </div>
+              <span class="ah-jitem__arrow">↗</span>
+              <span class="ah-jitem__bar"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================================================================
+       FOOTER — CURTAIN REVEAL, LIVE DHAKA CLOCK & VARIABLE WORDMARK
+       ================================================================ -->
+  <footer class="ah-footer-wrap" id="contact">
+    <div class="ah-grain"></div>
+    <div class="ah-container ah-footer__inner">
+      <div class="ah-footer__top">
+        <h2>Got an idea?<br /><em class="ah-serif-accent ah-serif-accent--ember">Let's talk.</em></h2>
+        <div class="ah-footer__contact">
+          <a href="mailto:hello@animo.studio" class="ah-footer__mail">hello@animo.studio</a>
+          <div class="ah-footer__phone">+880 (0) 123 456 789</div>
+          <button type="button" class="ah-btn ah-btn--ember" data-magnetic data-modal-open="modal-project">
+            <span>Start a project</span>
+            <span class="ah-btn__icon">↗</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="ah-footer__cols">
+        <div class="ah-footer__col">
+          <h4>Sitemap</h4>
+          <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">Studio</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#work">Work</a></li>
+            <li><a href="#journal">Journal</a></li>
+          </ul>
+        </div>
+        <div class="ah-footer__col">
+          <h4>Socials</h4>
+          <ul>
+            <li><a href="#contact">Instagram ↗</a></li>
+            <li><a href="#contact">Dribbble ↗</a></li>
+            <li><a href="#contact">Behance ↗</a></li>
+            <li><a href="#contact">LinkedIn ↗</a></li>
+          </ul>
+        </div>
+        <div class="ah-footer__col">
+          <h4>Studio</h4>
+          <p>Level 5, 12 Studio Lane<br />Gulshan, Dhaka 1212<br />Bangladesh</p>
+          <a href="#contact" class="ah-link"><span>Get directions</span><span class="ah-link__arrow">→</span></a>
+        </div>
+        <div class="ah-footer__col">
+          <h4>Local Time</h4>
+          <div class="ah-clock" id="ah-dhaka-clock">00:00<span class="ah-clock__sec">:00</span></div>
+          <div class="ah-clock__status">
+            <span class="ah-clock__dot" id="ah-studio-dot"></span>
+            <span id="ah-studio-status">Studio status</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="ah-wordmark" id="ah-wordmark" aria-hidden="true">
+        <span class="ah-wm-char">A</span>
+        <span class="ah-wm-char">n</span>
+        <span class="ah-wm-char">i</span>
+        <span class="ah-wm-char">m</span>
+        <span class="ah-wm-char">o</span>
+        <span class="ah-wm-reg">®</span>
+      </div>
+
+      <div class="ah-footer__legal">
+        <div>© 2026 Animo Studio. Crafted in Dhaka for the world.</div>
+        <div class="ah-footer__links">
+          <a href="#contact">Privacy</a>
+          <a href="#contact">Terms</a>
+          <a href="#contact">Cookies</a>
+        </div>
+        <button type="button" class="ah-totop" id="ah-totop" data-magnetic aria-label="Back to top">
+          <svg viewBox="0 0 48 48" aria-hidden="true">
+            <circle class="track" cx="24" cy="24" r="21" />
+            <circle class="progress" cx="24" cy="24" r="21" />
+          </svg>
+          <span>↑</span>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Showreel Modal -->
+  <div class="ah-modal" id="modal-showreel" role="dialog" aria-modal="true" aria-labelledby="reel-title">
+    <div class="ah-modal__dialog">
+      <button type="button" class="ah-modal__close" aria-label="Close modal">×</button>
+      <div class="ah-label"><span class="ah-label__num">(REEL)</span><span>2019 — 2026 Showreel</span></div>
+      <h3 class="ah-h2" id="reel-title" style="margin-top:12px;font-size:clamp(1.6rem,3vw,2.4rem)">Motion, WebGL &amp; <em class="ah-serif-accent">Brand Craft</em></h3>
+      <div class="ah-reel-preview">
+        <div style="text-align:center;">
+          <div class="ah-reel-preview__bars" style="justify-content:center;margin-bottom:18px;">
+            <span></span><span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <div style="font-size:13px;letter-spacing:0.18em;text-transform:uppercase;color:var(--ah-gold)">Animo Studio · 90s Anthology</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Start Project Modal -->
+  <div class="ah-modal" id="modal-project" role="dialog" aria-modal="true" aria-labelledby="proj-modal-title">
+    <div class="ah-modal__dialog">
+      <button type="button" class="ah-modal__close" aria-label="Close modal">×</button>
+      <div class="ah-label"><span class="ah-label__num">(Q4 2026)</span><span>Two studio slots open</span></div>
+      <h3 class="ah-h2" id="proj-modal-title" style="margin-top:12px;font-size:clamp(1.6rem,3vw,2.4rem)">Start a <em class="ah-serif-accent">project.</em></h3>
+      <form class="ah-form" id="ah-project-form">
+        <div class="ah-form__row">
+          <input class="ah-input" type="text" placeholder="Your name" required />
+          <input class="ah-input" type="email" placeholder="Work email" required />
+        </div>
+        <div class="ah-form__row">
+          <input class="ah-input" type="text" placeholder="Company / Brand" />
+          <input class="ah-input" type="text" placeholder="Scope (e.g. Rebrand + WebGL)" />
+        </div>
+        <textarea class="ah-input" rows="3" placeholder="Tell us what you're building and your timeline..." required></textarea>
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;">
+          <span class="ah-form__msg" id="ah-form-msg"></span>
+          <button type="submit" class="ah-btn ah-btn--ember" data-magnetic>
+            <span>Send inquiry</span>
+            <span class="ah-btn__icon">↗</span>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Core Libraries (UMD builds work on both http:// and file://) -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.158.0/build/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+
+  <!-- Aurem Modules -->
+  <script src="js/hero-gl.js"></script>
+  <script src="js/hero.js"></script>
+  <script src="js/about-gl.js"></script>
+  <script src="js/about.js"></script>
+  <script src="js/services-gl.js"></script>
+  <script src="js/services.js"></script>
+  <script src="js/work.js"></script>
+  <script src="js/clients.js"></script>
+  <script src="js/team.js"></script>
+  <script src="js/journal.js"></script>
+  <script src="js/footer.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/core.js"></script>
+</body>
+</html>
