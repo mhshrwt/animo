@@ -1,0 +1,412 @@
+/* ==========================================================================
+   Aurem Studio — Header, Sliding Pill Nav, Dropdowns & Fullscreen Tree Menu
+   ========================================================================== */
+
+.ah-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 200;
+  padding: 20px var(--ah-gutter);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  transition: padding 0.4s var(--ah-ease), background 0.4s var(--ah-ease);
+  pointer-events: none;
+}
+
+.ah-nav > * {
+  pointer-events: auto;
+}
+
+.ah-nav.is-scrolled {
+  padding-block: 14px;
+}
+
+/* Logo */
+.ah-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--ah-display);
+  font-weight: 700;
+  font-size: 19px;
+  letter-spacing: -0.03em;
+  color: var(--ah-text);
+  z-index: 210;
+}
+
+.ah-logo sup {
+  font-size: 10px;
+  font-weight: 600;
+  opacity: 0.7;
+  margin-left: 1px;
+}
+
+/* Center Glass Pill Navigation */
+.ah-nav__links {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 5px;
+  border-radius: 999px;
+  background: var(--ah-glass);
+  border: 1px solid var(--ah-line);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.35);
+}
+
+.ah-nav__indicator {
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  height: calc(100% - 10px);
+  width: 72px;
+  border-radius: 999px;
+  background: rgba(200, 16, 46, 0.34);
+  border: 1px solid rgba(255, 90, 42, 0.36);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.ah-nav__item {
+  position: relative;
+  z-index: 1;
+}
+
+.ah-nav__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: rgba(247, 239, 233, 0.78);
+  transition: color 0.25s ease;
+  white-space: nowrap;
+}
+
+.ah-nav__link.is-active,
+.ah-nav__link:hover,
+.ah-nav__item.is-open > .ah-nav__link {
+  color: #fff;
+}
+
+.ah-nav__chev {
+  width: 10px;
+  height: 10px;
+  transition: transform 0.3s var(--ah-ease);
+  opacity: 0.65;
+}
+
+.ah-nav__item.is-open .ah-nav__chev {
+  transform: rotate(180deg);
+}
+
+/* Dropdown Panel */
+.ah-dropdown {
+  position: absolute;
+  top: calc(100% + 14px);
+  left: 0;
+  min-width: 220px;
+  padding: 8px;
+  border-radius: 18px;
+  background: rgba(16, 9, 13, 0.94);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  box-shadow: 0 24px 50px rgba(0, 0, 0, 0.6);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(8px);
+  transition: opacity 0.25s var(--ah-ease), transform 0.25s var(--ah-ease), visibility 0.25s;
+}
+
+.ah-nav__item.is-open .ah-dropdown {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.ah-dropdown a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 14px;
+  border-radius: 12px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--ah-muted);
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.ah-dropdown a:hover {
+  background: rgba(255, 90, 42, 0.14);
+  color: #fff;
+}
+
+.ah-dropdown a span.ah-dd-tag {
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ah-ember);
+}
+
+/* Right Controls */
+.ah-nav__actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  z-index: 210;
+}
+
+.ah-social-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--ah-glass);
+  border: 1px solid var(--ah-line);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  display: grid;
+  place-items: center;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ah-text);
+  transition: border-color 0.3s ease, background 0.3s ease, color 0.3s ease;
+}
+
+.ah-social-circle:hover {
+  border-color: var(--ah-ember);
+  background: rgba(255, 90, 42, 0.18);
+  color: var(--ah-gold);
+}
+
+.ah-menu-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 6px 6px 6px 18px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--ah-ember) 0%, #c8102e 100%);
+  color: #fff;
+  font-size: 13.5px;
+  font-weight: 700;
+  box-shadow: 0 12px 30px -8px rgba(255, 90, 42, 0.55);
+}
+
+.ah-menu-btn__icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: rgba(7, 6, 10, 0.24);
+  display: grid;
+  place-items: center;
+  position: relative;
+}
+
+.ah-menu-btn__lines {
+  width: 13px;
+  height: 7px;
+  position: relative;
+}
+
+.ah-menu-btn__lines span {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 1.5px;
+  background: #fff;
+  border-radius: 2px;
+  transition: transform 0.35s var(--ah-ease), top 0.35s var(--ah-ease);
+}
+
+.ah-menu-btn__lines span:first-child { top: 0; }
+.ah-menu-btn__lines span:last-child { top: 5.5px; }
+
+.ah-menu-btn.is-open .ah-menu-btn__lines span:first-child {
+  top: 3px;
+  transform: rotate(45deg);
+}
+
+.ah-menu-btn.is-open .ah-menu-btn__lines span:last-child {
+  top: 3px;
+  transform: rotate(-45deg);
+}
+
+@media (max-width: 1060px) {
+  .ah-nav__links,
+  .ah-social-circle {
+    display: none;
+  }
+}
+
+/* Fullscreen Tree Menu Drawer */
+.ah-menu {
+  position: fixed;
+  inset: 0;
+  z-index: 190;
+  background:
+    radial-gradient(circle at 88% 12%, rgba(200, 16, 46, 0.26) 0%, transparent 45%),
+    radial-gradient(circle at 12% 88%, rgba(255, 90, 42, 0.14) 0%, transparent 50%),
+    var(--ah-ink);
+  clip-path: circle(0% at 95% 5%);
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 112px var(--ah-gutter) 40px;
+}
+
+.ah-menu.is-open {
+  pointer-events: auto;
+}
+
+.ah-menu__grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: clamp(32px, 6vw, 96px);
+  align-items: center;
+  max-width: 1480px;
+  width: 100%;
+  margin-inline: auto;
+  flex: 1;
+}
+
+@media (max-width: 860px) {
+  .ah-menu__grid {
+    grid-template-columns: 1fr;
+    align-content: start;
+    overflow-y: auto;
+  }
+}
+
+.ah-menu__primary {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ah-menu__row {
+  overflow: hidden;
+}
+
+.ah-menu__link {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 22px;
+  padding: 4px 0;
+  font-family: var(--ah-display);
+  font-size: clamp(2rem, 4.4vw, 3.85rem);
+  font-weight: 650;
+  line-height: 1.05;
+  letter-spacing: -0.04em;
+  color: rgba(247, 239, 233, 0.85);
+  transition: color 0.3s ease, transform 0.35s var(--ah-ease);
+}
+
+.ah-menu__num {
+  font-family: var(--ah-sans);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  color: var(--ah-ember);
+  width: 24px;
+}
+
+.ah-menu__plus {
+  font-family: var(--ah-sans);
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--ah-ember);
+  margin-left: 6px;
+  transition: transform 0.3s var(--ah-ease);
+}
+
+.ah-menu__link.is-selected,
+.ah-menu__link:hover {
+  color: var(--ah-blush);
+  transform: translateX(10px);
+}
+
+.ah-menu__link.is-selected .ah-menu__label,
+.ah-menu__link:hover .ah-menu__label {
+  font-family: var(--ah-serif);
+  font-style: italic;
+  font-weight: 400;
+}
+
+.ah-menu__subpanel {
+  border-left: 1px solid var(--ah-line);
+  padding-left: clamp(24px, 4vw, 56px);
+  min-height: 220px;
+}
+
+@media (max-width: 860px) {
+  .ah-menu__subpanel {
+    border-left: none;
+    border-top: 1px solid var(--ah-line);
+    padding-left: 0;
+    padding-top: 24px;
+    min-height: auto;
+  }
+}
+
+.ah-menu__subhead {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--ah-muted);
+  margin-bottom: 18px;
+}
+
+.ah-menu__subhead sup {
+  color: var(--ah-ember);
+  margin-left: 4px;
+}
+
+.ah-menu__sublist {
+  display: flex;
+  flex-direction: column;
+}
+
+.ah-menu__sublist a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--ah-line);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--ah-text);
+  transition: color 0.25s ease, padding-left 0.3s var(--ah-ease);
+}
+
+.ah-menu__sublist a:hover {
+  color: var(--ah-gold);
+  padding-left: 8px;
+}
+
+.ah-menu__footer {
+  max-width: 1480px;
+  width: 100%;
+  margin-inline: auto;
+  padding-top: 20px;
+  border-top: 1px solid var(--ah-line);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 13px;
+  color: var(--ah-muted);
+}
+
+.ah-menu__footer a:hover {
+  color: var(--ah-gold);
+}
